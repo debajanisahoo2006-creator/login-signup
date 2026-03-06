@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Auth System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Login</h2>
+        <div id="loginStatus"></div>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="loginEmail">Email</label>
+                <input type="email" id="loginEmail" placeholder="Enter your email">
+                <span id="lEmailError" class="error-message"></span>
+            </div>
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <input type="password" id="loginPassword" placeholder="Enter your password">
+                <span id="lPassError" class="error-message"></span>
+            </div>
+            <button type="submit">Login</button>
+        </form>
+        <p class="switch-page">Don't have an account? <a href="signup.html">Sign Up</a></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
